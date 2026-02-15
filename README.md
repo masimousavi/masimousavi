@@ -1,16 +1,33 @@
-## Hi there 👋
+# 👋 Hi, I'm Masi Mousavi
 
-<!--
-**masimousavi/masimousavi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend Developer specializing in Python and scalable backend systems.
 
-Here are some ideas to get you started:
+I design and build production-ready APIs, data pipelines, and distributed services with a focus on clean architecture, performance, and reliability.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🔧 Tech Stack
+- Python, FastAPI
+- PostgreSQL, Redis
+- Docker, Linux
+- Asyncio, Web Scraping
+- REST API Design
+
+---
+
+## 🚀 Featured Projects
+- News Aggregator System
+- URL Shortener
+- Auth Service
+- Distributed Scraper
+
+---
+
+## 🌍 Open to Opportunities
+- Remote backend roles
+- International companies
+- Open source collaboration
+
+---
+
+📫 Contact: masi.dev@gmail.com
